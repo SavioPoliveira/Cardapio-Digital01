@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="overlay"></div>
+        <div class="logo-container">
+            <img src="./img/logo.jpg" alt="Logo do Restaurante" class="logo">
+        </div>
+    </header>
+
+    <!-- NAVBAR AJUSTADA COM OS LINKS CORRETOS -->
+     <!-- Categorias de menu de navegaçao-->
+    <nav class="category-nav">
+        <div class="nav-scroll">
+            <a href="#grupo-pratos" class="nav-link active">🍽️ Pratos</a>
+            <a href="#grupo-petisco-e-entradas" class="nav-link">🍝 petisco e entradas</a>
+            <a href="#grupo-refrigerantes" class="nav-link">🥤 Refrigerantes</a>
+            <a href="#grupo-sucos" class="nav-link">🍹 Sucos</a>
+            <a href="#grupo-cervejas" class="nav-link">🍺 Cervejas</a>
+            <a href="#grupo-whisky" class="nav-link">🥃 Whisky</a>
+            <a href="#grupo-agua" class="nav-link">💧 Água</a>
+            <a href="#grupo-sanduiches" class="nav-link">🍔 Sanduíches</a>
+            <a href="#grupo-sobremesas" class="nav-link">🍰 Sobremesas</a>
+        </div>
+    </nav>
+
+    <main class="menu-container">
+
+        <!-- SEÇÃO: PRATOS -->
+        <section class="menu-section" id="grupo-pratos">
+            <h2 class="section-title">Pratos <span>🍽️</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="1" data-price="35.00">
+                    <img src="./img/prato 01.jpg" alt="Peixe Frito" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Peixe a Moda Casa</h3>
+                        <p class="item-description">Acompanhamento: Peixe frito,Pure de batata,Feijao,Arroz Branco e farora..</p>
+                       <p class="item-description">Serve 02 Pessoas</p>
+                        <span class="item-price">R$ 35,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="2" data-price="35.00">
+                    <img src="./img/prato 02.jpg" alt="Peixe Grelhado" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Peixe Grelhado</h3>
+                        <p class="item-description">Acompanhamento: Arroz branco, salada crua, feijão, farofa e vinagrete.</p>
+                        <span class="item-price">R$ 35,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: Petisco & Entradas -->
+        <section class="menu-section" id="grupo-petisco-e-entradas">
+            <h2 class="section-title">petisco e entradas <span>🍝</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="3" data-price="28.00">
+                    <img src="./img/batata.jpg" alt="Batata frita" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Batata frita</h3>
+                        <p class="item-description">Massa artesanal, molho bolonhesa da casa e muito queijo gratinado.</p>
+                        <span class="item-price">R$ 28,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="menu-item" data-id="3" data-price="28.00">
+                    <img src="./img/macaxeira.jpg" alt="Lasanha" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Macaxeira Frita</h3>
+                        <p class="item-description">Massa artesanal, molho bolonhesa da casa e muito queijo gratinado.</p>
+                        <span class="item-price">R$ 28,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>                
+
+        </section>
+
+        <!-- SEÇÃO: REFRIGERANTES -->
+        <section class="menu-section" id="grupo-refrigerantes">
+            <h2 class="section-title">Refrigerantes <span>🥤</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="4" data-price="6.00">
+                    <img src="./img/coca.jpg" alt="Refrigerante" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Coca-Cola</h3>
+                        <p class="item-description">Lata de 350ml trincando de gelada.</p>
+                        <span class="item-price">R$ 6,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: SUCOS -->
+        <section class="menu-section" id="grupo-sucos">
+            <h2 class="section-title">Sucos <span>🍹</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="5" data-price="8.00">
+                    <img src="./img/suco.jpg" alt="Suco" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Suco de Laranja</h3>
+                        <p class="item-description">Suco natural da fruta, copo de 400ml.</p>
+                        <span class="item-price">R$ 8,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: CERVEJAS -->
+        <section class="menu-section" id="grupo-cervejas">
+            <h2 class="section-title">Cervejas <span>🍺</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="6" data-price="10.00">
+                    <img src="./img/cerveja.jpg" alt="Cerveja" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Cerveja Long Neck</h3>
+                        <p class="item-description">Marcas variadas (Consulte disponibilidade).</p>
+                        <span class="item-price">R$ 10,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: WHISKY -->
+        <section class="menu-section" id="grupo-whisky">
+            <h2 class="section-title">Whisky <span>🥃</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="7" data-price="22.00">
+                    <img src="./img/whisky.jpg" alt="Whisky" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Dose Red Label</h3>
+                        <p class="item-description">Dose de 50ml servida com ou sem gelo.</p>
+                        <span class="item-price">R$ 22,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: ÁGUA -->
+        <section class="menu-section" id="grupo-agua">
+            <h2 class="section-title">Água <span>💧</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="8" data-price="4.00">
+                    <img src="./img/agua.jpg" alt="Água" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Água Mineral</h3>
+                        <p class="item-description">Sem gás / Com gás 500ml.</p>
+                        <span class="item-price">R$ 4,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: SANDUÍCHES -->
+        <section class="menu-section" id="grupo-sanduiches">
+            <h2 class="section-title">Sanduíches <span>🍔</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="9" data-price="18.00">
+                    <img src="./img/sanduiche.jpg" alt="Sanduíche" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">X-Burguer Artesanal</h3>
+                        <p class="item-description">Blend de 150g, muito queijo prato, maionese artesanal no pão brioche.</p>
+                        <span class="item-price">R$ 18,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: SOBREMESAS -->
+        <section class="menu-section" id="grupo-sobremesas">
+            <h2 class="section-title">Sobremesas <span>🍰</span></h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="10" data-price="12.00">
+                    <img src="./img/pudim.jpg" alt="Sobremesa" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Pudim de Leite Moça</h3>
+                        <p class="item-description">Fatia generosa com calda de caramelo artesanal.</p>
+                        <span class="item-price">R$ 12,00</span>
+                        <div class="item-actions">
+                            <div class="counter-container">
+                                <button class="btn-counter btn-minus">-</button>
+                                <span class="item-quantity">0</span>
+                                <button class="btn-counter btn-plus">+</button>
+                            </div>
+                            <button class="btn-item-order">Fazer Pedido <span style="margin-left:5px;">🟢</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="cart-footer">
+        <div class="footer-content">
+            <div class="total-container">
+                <span class="total-label">Total do Pedido:</span>
+                <span id="total-price" class="total-value">R$ 0,00</span>
+            </div>
+            <div class="action-buttons">
+                <button id="btn-order" class="btn btn-order-submit">Fazer Pedido</button>
+                <button id="btn-whatsapp" class="btn btn-whatsapp-submit">Enviar WhatsApp</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
